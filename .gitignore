@@ -1,0 +1,14 @@
+# Environment files
+backend/.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Django
+db.sqlite3
+
+# Node (for your frontend)
+node_modules/
+dist/
